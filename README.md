@@ -197,6 +197,28 @@ Currently sharpening my edge across **machine learning, applied AI automation, b
 ## 🚀 Featured Projects
 
 <details open>
+<summary><b>🤖 Pilot AI — Local Ollama Assistant</b></summary>
+
+A Python assistant with local LLM reasoning, a permission-checked tool registry, optional voice interaction and Windows desktop controls.
+
+**Stack:** Python · Ollama · SQLite · SpeechRecognition · pyttsx3
+
+[Explore the source and setup guide](https://github.com/Sharukh13/pilot-ai-assistant)
+
+</details>
+
+<details open>
+<summary><b>⚛️ Genesis Quantum Wallet — Ethereum Testnet Prototype</b></summary>
+
+A locally hosted Flask and Web3 wallet for generating accounts, checking balances, preparing and signing Ethereum transactions, and checking receipts on Sepolia.
+
+**Stack:** Python · Flask · Web3.py · JavaScript
+
+[Explore the source and setup guide](https://github.com/Sharukh13/genesis-quantum-wallet)
+
+</details>
+
+<details open>
 <summary><b>📈 ProfitPulse — AI-Powered Stock Analysis Platform</b></summary>
 <br/>
 
@@ -209,7 +231,7 @@ An AI-driven platform that analyzes real-time market data and turns it into **be
 | **Performance** | Real-time market data ingestion |
 | **Security** | Read-only market data, no funds custody |
 | **Impact** | Simplifies investment decisions for beginners |
-| **Repository** | `github.com/SHARUKH2005` *(link project repo here)* |
+| **Repository** | Source not linked |
 
 Built to bridge the gap between raw financial data and actionable, easy-to-understand guidance for first-time investors.
 
@@ -228,7 +250,7 @@ A full manpower consultancy platform built for a drilling operations company, fe
 | **Performance** | Streamlined candidate → job pipeline |
 | **Security** | Role-based access for recruiters/candidates |
 | **Impact** | Reduced manual screening effort in recruitment |
-| **Repository** | `github.com/SHARUKH2005` *(link project repo here)* |
+| **Repository** | Source not linked |
 
 Delivered during an internship, combining real recruitment workflows with AI-assisted candidate-job matching.
 
@@ -247,7 +269,7 @@ An AI-powered job matching system paired with an **intelligent resume generator*
 | **Performance** | In active development |
 | **Security** | User data handled per standard auth practices |
 | **Impact** | Speeds up job discovery & resume creation |
-| **Repository** | `github.com/SHARUKH2005` *(link project repo here)* |
+| **Repository** | Source not linked |
 
 </details>
 
@@ -264,7 +286,7 @@ An AI assistant capable of **facial recognition, emotion detection, and interact
 | **Performance** | In active development |
 | **Security** | Local/consent-based facial data processing |
 | **Impact** | Explores emotionally-aware AI interaction |
-| **Repository** | `github.com/SHARUKH2005` *(link project repo here)* |
+| **Repository** | Source not linked |
 
 </details>
 
@@ -281,7 +303,7 @@ Built an AI-based solution under time pressure as part of **Team PyNnovators**, 
 | **Performance** | Delivered within hackathon time constraints |
 | **Security** | N/A — prototype build |
 | **Impact** | Shortlisted for internship opportunities |
-| **Repository** | `github.com/SHARUKH2005` *(link project repo here)* |
+| **Repository** | Source not linked |
 
 </details>
 
@@ -369,12 +391,12 @@ Built an AI-based solution in a team environment under hackathon constraints, de
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARUKH2005&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SHARUKH2005&theme=tokyonight&hide_border=true&background=0D0221&ring=7C3AED&fire=22D3EE&currStreakLabel=A78BFA" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharukh13&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sharukh13&theme=tokyonight&hide_border=true&background=0D0221&ring=7C3AED&fire=22D3EE&currStreakLabel=A78BFA" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARUKH2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=F8FAFC" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharukh13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=F8FAFC" width="49%"/>
 
 </div>
 
@@ -385,7 +407,7 @@ Built an AI-based solution in a team environment under hackathon constraints, de
 ## ACTIVITY
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SHARUKH2005/Sharukh-Sameer/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/Sharukh13/Sharukh-Sameer/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
 </p>
 
 ---
